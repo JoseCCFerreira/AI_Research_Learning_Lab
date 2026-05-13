@@ -1,0 +1,9 @@
+[project]
+name = "ai-research-learning-lab"
+version = "0.1.0"
+description = "Laboratório local de investigação, RAG fallback, flashcards, quizzes, knowledge map e aprendizagem adaptativa."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,1 @@
+from src.ui import setup_page; from src.research_platform import search,connect_sqlite; import streamlit as st; setup_page('Semantic Search'); connect_sqlite(); st.title('Semantic Search'); q=st.text_input('Query','local analytics'); st.dataframe(search(q),use_container_width=True)

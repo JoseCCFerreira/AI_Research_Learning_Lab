@@ -1,0 +1,1 @@
+from src.ui import setup_page; from src.research_platform import q,build_duckdb; import streamlit as st, plotly.express as px; setup_page('Knowledge Map'); build_duckdb(); st.title('Knowledge Map'); d=q('select * from mart_concept_mastery'); st.plotly_chart(px.bar(d,x='concept',y='appearances'),use_container_width=True)

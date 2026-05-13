@@ -1,0 +1,2 @@
+from src.ui import setup_page,card; from src.ai_local import ask_local_ai; import streamlit as st; setup_page('Local AI'); st.title('Local AI Assistant'); p=st.text_area('Prompt','Summarize my research direction');
+if st.button('Ask'): r=ask_local_ai(p); card(r['mode'],r['text'])

@@ -1,0 +1,2 @@
+from src.ui import setup_page; from src.research_platform import connect_sqlite,ingest_text; import pandas as pd, streamlit as st; setup_page('Document Library'); con=connect_sqlite(); st.title('Document Library'); title=st.text_input('Title','New note'); body=st.text_area('Body','Write or paste research text here.');
+if st.button('Ingest'): ingest_text(con,title,body,'manual'); st.success('Ingested'); st.dataframe(pd.read_sql_query('select * from documents',con),use_container_width=True)

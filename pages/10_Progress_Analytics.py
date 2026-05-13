@@ -1,0 +1,1 @@
+from src.ui import setup_page; from src.research_platform import q,build_duckdb; import streamlit as st; setup_page('Progress'); build_duckdb(); st.title('Progress Analytics'); st.dataframe(q('select * from mart_study_progress'),use_container_width=True)

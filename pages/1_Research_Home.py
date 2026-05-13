@@ -1,0 +1,1 @@
+from src.ui import setup_page; from src.research_platform import q,build_duckdb,connect_sqlite; import streamlit as st; setup_page('Research Home'); connect_sqlite(); build_duckdb(); st.title('Research Home'); st.dataframe(q('select * from mart_document_coverage'),use_container_width=True)

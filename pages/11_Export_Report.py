@@ -1,0 +1,1 @@
+from src.ui import setup_page,card; import streamlit as st; setup_page('Export'); st.title('Export Report'); card('HTML export','Use portfolio_site/index.html as the public report shell; add screenshots and findings.')

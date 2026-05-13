@@ -1,0 +1,2 @@
+from src.ui import setup_page; from src.research_platform import connect_sqlite,generate_flashcards; import pandas as pd, streamlit as st; setup_page('Flashcards'); con=connect_sqlite(); st.title('Flashcards');
+if st.button('Generate flashcards'): generate_flashcards(con); st.dataframe(pd.read_sql_query('select * from flashcards',con),use_container_width=True)

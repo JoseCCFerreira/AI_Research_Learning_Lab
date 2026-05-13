@@ -1,0 +1,2 @@
+from src.ui import setup_page,card; from src.research_platform import q,build_duckdb; import streamlit as st; setup_page('Learning Plan'); build_duckdb(); st.title('Learning Plan'); d=q('select * from mart_study_progress order by minutes asc');
+for r in d.itertuples(index=False): card(r.title,f'Study next. Minutes so far: {r.total_minutes}')

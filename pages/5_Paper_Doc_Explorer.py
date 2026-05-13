@@ -1,0 +1,1 @@
+from src.ui import setup_page; from src.research_platform import connect_sqlite; import pandas as pd, streamlit as st; setup_page('Explorer'); con=connect_sqlite(); st.title('Paper/Doc Explorer'); st.dataframe(pd.read_sql_query('select * from chunks',con),use_container_width=True)
